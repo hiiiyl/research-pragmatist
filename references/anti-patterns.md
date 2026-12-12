@@ -73,3 +73,33 @@ Do not add redundant baselines or artificial controls solely to anticipate every
 ## Disguised recurrence
 
 Judge behavior, not names: renaming an audit to a review or a gate to a readiness check does not make it necessary.
+
+
+## Academic-writing anti-patterns
+
+### Abstract as a method inventory
+Do not spend the abstract listing modules, equations, or implementation details. Lead from the real problem to the specific gap, defining mechanism, decisive quantitative evidence, and supported implication.
+
+### Introduction as a literature catalogue
+Do not summarize papers one by one without a connected argument. Group research by problem or mechanism, compare what each stream addresses, and identify the precise unresolved issue that motivates the study.
+
+### Generic research gap
+Avoid unsupported claims such as "few studies have considered" or "no existing method can." State the exact operating condition, assumption, objective, or interaction that remains insufficiently handled.
+
+### Formula dumping
+Do not place equations without explaining the decision or physical meaning they represent. Introduce the problem first, define symbols and assumptions, and connect each central formula to the algorithm and measurable outcome.
+
+### Results as a figure transcription
+Do not repeat every table or plot value in prose. State the key finding, quantify the important contrast, and explain its relevance. Keep cohorts, policies, and diagnostic settings distinct.
+
+### Discussion as a defensive audit
+Do not spend most of the Discussion listing caveats, stress tests, or hypothetical reviewer objections. Interpret why the method worked, which mechanisms mattered, and what the results mean. Report material limitations once and proportionally.
+
+### Conclusion as a second abstract
+Do not copy the abstract or repeat every section. Synthesize the method, strongest evidence, and engineering/scientific implication, then close with the most important boundary or next step.
+
+### Overclaiming system or safety benefits
+Do not turn local metric gains into system-level improvement without system-level evidence. Do not turn zero observed events under a specified model into an unconditional safety guarantee. State the tested conditions and assumptions.
+
+### Venue mismatch
+Do not write every engineering paper as a machine-learning paper. Use the target journal's audience and field vocabulary. For systems and transportation venues, explain operational decisions and system-level consequences when they are genuinely part of the research.
