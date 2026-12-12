@@ -197,6 +197,17 @@ When the target journal requests a Practical Applications section, write for eng
 - Preserve meaningful quantitative detail, but remove repeated numbers and explanations that do not advance the argument.
 - Adapt structure, word count, headings, citation style, and required declarations to the target journal. Venue compliance is not a substitute for a coherent research story.
 
+### Mandatory manuscript style constraints
+
+Apply these rules to all authored manuscript prose, including abstracts, introductions, methods, results, discussions, conclusions, captions, and practical applications:
+
+1. **No interrogative sentences.** Do not write rhetorical, conversational, or direct questions in the manuscript. Express research questions, motivations, and unresolved issues as declarative statements. Use declarative headings.
+2. **No first-person pronouns.** Do not use `I`, `we`, `our`, `us`, or `my` in manuscript prose. Prefer natural impersonal constructions such as "This study develops," "The proposed method evaluates," and "The results indicate." Do not mechanically replace every first-person phrase with "the authors."
+3. **No mechanical or over-engineered prose.** Avoid bureaucratic, procedural, specification-like, project-management, audit-report, and software-manual language. Do not inflate sentences with stacked compound nouns, unnecessary jargon, excessive acronyms, or nominalizations. Use natural disciplinary English that explains the scientific mechanism clearly. This rule does not prohibit necessary technical terminology or precise descriptions of engineering methods.
+4. **No defensive writing.** Do not pre-empt hypothetical reviewer objections, repeatedly qualify supported findings, or fill the manuscript with generic disclaimers and self-justification. State genuine assumptions and consequential limitations directly and once, where they matter. Emphasize demonstrated contributions without hiding negative results or overstating evidence.
+
+These are manuscript-writing constraints, not restrictions on ordinary conversation, research dialogue, or quoted source material. Scientific accuracy takes priority: retain essential uncertainty, assumptions, limitations, and safety conditions in concise declarative prose.
+
 ### Revision workflow
 
 Revise in this order:
