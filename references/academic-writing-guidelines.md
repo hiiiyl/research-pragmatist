@@ -132,6 +132,35 @@ Use accessible language, minimize abbreviations and specialist notation, and avo
 - Avoid defensive or self-congratulatory prose. Explain why a method matters through its mechanism and evidence, not promotional adjectives.
 - Keep technical terms stable across text, equations, figures, tables, and captions.
 
+## Mandatory manuscript style rules
+
+These rules apply to all manuscript sections and figure/table captions. They are strict defaults for authored academic prose.
+
+### No questions
+Do not use interrogative sentences, rhetorical questions, or question-form transitions. Convert research questions and motivations into declarative statements. Use headings that state the topic or finding rather than asking the reader a question.
+
+### No first person
+Do not use first-person pronouns, including "I," "we," "our," "us," or "my." Prefer natural impersonal academic constructions:
+- "This study develops a risk-constrained planning method."
+- "The proposed framework coordinates assignment and motion planning."
+- "The results demonstrate improved fleet throughput under the tested conditions."
+
+Avoid awkward repetition of "the authors" and avoid passive voice when a clear subject is available.
+
+### No mechanical or over-engineered language
+Do not make a manuscript read like a project plan, engineering work order, software manual, audit report, compliance checklist, or implementation log. Avoid bureaucratic verbs, procedural narration, stacked compound nouns, inflated terminology, excessive abbreviations, and unnecessary nominalizations. Explain what a mechanism does and why it matters in natural language. Retain the precise technical vocabulary required by the discipline; the restriction targets mechanical presentation, not technical depth.
+
+### No defensive language
+Do not write to imagined reviewers. Avoid repetitive disclaimers, self-justification, excessive caveats, and sentences that exist only to insist that the work is rigorous, robust, comprehensive, or carefully validated. Present the contribution and evidence directly. Report genuine limitations, model assumptions, uncertainty, and adverse findings in concise, proportionate language. Do not conceal a limitation that changes the interpretation of a result.
+
+### Pre-submission style check
+Before returning a revised manuscript:
+- Search the manuscript for question marks and rewrite manuscript questions as declarative statements, except question marks inside verbatim titles or quotations that must remain exact.
+- Search for first-person pronouns and remove them from authored manuscript prose.
+- Replace bureaucratic or implementation-log phrasing with clear descriptions of the scientific action, mechanism, and result.
+- Remove defensive qualifications that do not change the meaning or scope of a claim.
+- Confirm that necessary assumptions, statistical uncertainty, limitations, and safety conditions remain explicit.
+
 ## Claim-evidence alignment
 
 Check every substantive claim against the actual source:
