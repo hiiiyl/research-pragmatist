@@ -103,3 +103,16 @@ Do not turn local metric gains into system-level improvement without system-leve
 
 ### Venue mismatch
 Do not write every engineering paper as a machine-learning paper. Use the target journal's audience and field vocabulary. For systems and transportation venues, explain operational decisions and system-level consequences when they are genuinely part of the research.
+
+
+## Interrogative manuscript prose
+Do not use rhetorical questions, direct questions, or question-form transitions in authored manuscript text. State the research problem, motivation, and gap declaratively.
+
+## First-person manuscript narration
+Do not use "I," "we," "our," "us," or "my" in authored manuscript prose. Use a natural impersonal subject such as "This study," "The method," or "The results." Do not replace every instance with repetitive "the authors" or awkward passive constructions.
+
+## Mechanical engineering-report language
+Do not make academic prose sound like a project plan, compliance checklist, engineering work order, software manual, audit report, or implementation log. Avoid bureaucratic wording, procedural narration, unnecessary jargon, stacked compound nouns, and inflated nominalizations. Keep necessary technical terminology, but explain mechanisms in clear disciplinary English.
+
+## Defensive manuscript language
+Do not pre-answer hypothetical reviewer objections or weaken supported results with repetitive caveats. State genuine assumptions and limitations once, clearly and proportionally. Do not hide adverse findings or inflate claims to compensate.
